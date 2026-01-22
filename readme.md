@@ -1,4 +1,6 @@
-# demo
+# harinam
 
-nothing
- hare krishna
+hare krishna hare krishna 
+krishna krishna hare hare
+hare rama hare rama 
+rama rama hare hare
